@@ -1,0 +1,14 @@
+.env*
+.banca-ids.json
+docs/
+supabase/
+tools/
+e2e/
+test-results/
+playwright-report/
+coverage/
+.referencia-original/
+CONTEXT.md
+AGENTS.md
+CLAUDE.md
+REGISTRO-FASE2.md

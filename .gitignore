@@ -8,3 +8,9 @@ data/
 test-results/
 playwright-report/
 *.tsbuildinfo
+.next/
+.vercel/
+coverage/
+.banca-ids.json
+.vercel
+.env*
