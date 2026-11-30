@@ -12,5 +12,7 @@ playwright-report/
 .vercel/
 coverage/
 .banca-ids.json
+/supabase/.branches/
+/supabase/.temp/
 .vercel
 .env*
