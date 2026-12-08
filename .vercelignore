@@ -1,0 +1,11 @@
+.env*
+.banca-ids.json
+/docs/
+/supabase/
+/tools/
+/e2e/
+/test-results/
+/playwright-report/
+/coverage/
+/.referencia-original/
+/*.md
